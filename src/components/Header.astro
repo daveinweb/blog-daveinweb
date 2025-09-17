@@ -1,0 +1,97 @@
+---
+---
+<div class="container">
+    <ul class="nav">
+        <li class="item-nav"><a href="#">Home</a></li>
+        <li class="item-nav"><a href="#">BedRoom</a></li>
+        <li class="item-nav dropdown">
+            <span>Notas</span>
+            <ul class="dropdown-menu">
+                <li><a href="#">Enlace 1</a></li>
+                <li><a href="#">Enlace 2</a></li>
+                <li><a href="#">Enlace 3</a></li>
+            </ul>
+        </li>
+        <li class="item-nav dropdown">
+            <span>Tips</span>
+            <ul class="dropdown-menu">
+                <li><a href="#">Consejo 1</a></li>
+                <li><a href="#">Consejo 2</a></li>
+                <li><a href="#">Consejo 3</a></li>
+            </ul>
+        </li>
+        <li class="item-nav dropdown">
+            <span>Streams</span>
+            <ul class="dropdown-menu">
+                <li><a href="#">Ver Stream</a></li>
+            </ul>
+        </li>
+    </ul>
+</div>
+
+<style>
+    .container {
+        width: 100%;
+        align-items: center;
+    }
+
+    .nav {
+        display: flex;
+        justify-content: space-around;
+        list-style: none;
+    }
+
+    .item-nav {
+        position: relative;
+        font-size: medium;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        text-decoration: none;
+    }
+
+    .item-nav span {
+        cursor: pointer;
+    }
+
+    /* Estilos para los submenús */
+    .dropdown-menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        background-color: #fff;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        width: 200px;
+        padding: 10px;
+        list-style: none;
+        margin: 0;
+    }
+
+    .dropdown-menu li {
+        padding: 8px;
+        text-align: left;
+    }
+
+    .dropdown-menu li a {
+        text-decoration: none;
+        color: #333;
+    }
+
+    .dropdown-menu li a:hover {
+        color: #018Fde;
+    }
+
+    /* Mostrar el submenú al pasar el mouse */
+    .dropdown:hover .dropdown-menu {
+        display: block;
+    }
+
+    .item-nav:hover {
+        color: #018Fde;
+    }
+
+    .item-nav a {
+        text-decoration: none;
+        color: #018Fde;
+    }
+</style>
